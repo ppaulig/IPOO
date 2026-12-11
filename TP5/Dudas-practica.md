@@ -1,0 +1,3 @@
+- Dudas comentarios ejercicio 2 y 3
+- Tests ejercicios 4, 5 y 6
+- Toman tests o diagrama de objetos en el parcial?
