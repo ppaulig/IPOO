@@ -1,0 +1,2 @@
+**Defina el concepto de genericidad.**  
+La genericidad es abstraer lo comun a un cojunto de entidades para definir un concepto que las incluya a todas. Una clase generica encapsula una estructura cuyo comportamiento es independiente del tipo de sus elementos.
